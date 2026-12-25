@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
         totalOut.textContent = total.toLocaleString('tr-TR') + ' TL';
         if (noteOut) {
             noteOut.textContent = qty >= 2
-                ? `Çoklu cihaz indirimi uygulandı. 1 yıl işçilik garantisi dahildir.`
+                ? `Çoklu cihaz indirimi uygulandı. KDV, koruma havuzu ve 1 yıl işçilik garantisi dahildir.`
                 : `KDV, koruma havuzu ve 1 yıl işçilik garantisi dahildir.`;
         }
     }

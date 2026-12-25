@@ -413,9 +413,9 @@ a {
 }
 
 .seg-btn.active {
-    background: var(--ink);
+    background: var(--accent);
     color: #FFFFFF;
-    border-color: var(--ink);
+    border-color: var(--accent);
 }
 
 .select-input {
@@ -949,6 +949,14 @@ a {
 
     .strip-item {
         border-bottom: 1px solid var(--border);
+    }
+
+    .strip-item:nth-child(2n) {
+        border-right: none;
+    }
+
+    .strip-item:nth-last-child(-n+2) {
+        border-bottom: none;
     }
 
     .service-grid-4 {
