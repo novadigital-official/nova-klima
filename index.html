@@ -9,17 +9,16 @@
     <link rel="canonical" href="https://www.antalyadaklimaservisi.com.tr/">
     <meta name="google-site-verification" content="google683b96f9e18d1ed7">
     <meta name="keywords" content="antalya klima servisi, antalya klima bakımı 1850 tl, klima gaz dolumu antalya, klima montajı, muratpaşa klima servisi, konyaaltı klima tamiri">
-    
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-EZXXYB2KNB"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-
       gtag('config', 'G-EZXXYB2KNB');
     </script>
-    
+
     <!-- OPEN GRAPH / SOCIAL -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.antalyadaklimaservisi.com.tr/">
@@ -41,12 +40,12 @@
     <meta name="geo.position" content="36.9081;30.6558">
     <meta name="ICBM" content="36.9081, 30.6558">
 
-    <!-- Premium Google Fonts: Plus Jakarta Sans (Headings) + Inter (Body) + IBM Plex Mono (Prices) -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600;700&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
+
     <link rel="icon" type="image/png" href="images/logo.png">
     <link rel="stylesheet" href="style.css">
 
@@ -127,12 +126,12 @@
 </head>
 <body>
 
-    <!-- 1. ACİL ANONS & SCARCITY ŞERİDİ -->
+    <!-- 1. 4-SEASON TRUST TOP STRIP -->
     <div class="top-announcement">
         <div class="container top-flex">
             <div class="notice-item">
-                <span class="notice-badge">ACİL MÜDAHALE</span>
-                <span class="announce-txt">⚡ Antalya Sıcaklarında 30 Dk Servis Ulaşımı: Bugün İçin Son 4 Ekip Randevusu</span>
+                <span class="notice-badge">4 Mevsim Servis</span>
+                <span class="announce-txt">Antalya Klima Bakım, İlaçlı Yıkama, Gaz Dolumu &amp; Montaj · 1 Yıl Yazılı Garanti</span>
             </div>
             <div class="notice-phone">
                 <a href="tel:05070871789" class="phone-link"><i class="fa-solid fa-phone"></i> 0507 087 17 89</a>
@@ -140,69 +139,82 @@
         </div>
     </div>
 
-    <!-- 2. ANA HEADER -->
-    <header class="site-header">
+    <!-- 2. STICKY HEADER -->
+    <header class="site-header" id="siteHeader">
         <div class="container header-flex">
             <a href="#" class="brand-box">
-                <img src="images/logo.png" alt="Nova Klima Logo" class="brand-logo-img" style="width: 44px; height: 44px; border-radius: 10px; object-fit: contain; background: #fff; padding: 2px; border: 1.5px solid rgba(14,165,233,0.6); margin-right: 10px;">
-                <span class="brand-name">ANTALYA'DA <span class="brand-accent">KLİMA</span></span>
+                <img src="images/logo.png" alt="Nova Klima Logo" class="brand-logo-img" width="40" height="40">
+                <div class="brand-meta">
+                    <span class="brand-name">ANTALYA'DA <span class="brand-accent">KLİMA</span></span>
+                    <span class="brand-sub">Bakım · Gaz · Montaj</span>
+                </div>
             </a>
+
+            <nav class="nav-links" aria-label="Ana menü">
+                <a href="#hizmetler">Hizmetler</a>
+                <a href="#fiyatlar">Fiyat Listesi</a>
+                <a href="#vitrin">Klima Vitrini</a>
+                <a href="#sss">Sık Sorulanlar</a>
+                <a href="#iletisim">Bölgeler</a>
+            </nav>
 
             <div class="header-actions">
                 <a href="tel:05070871789" class="btn btn-outline-nav">
                     <i class="fa-solid fa-phone"></i> 0507 087 17 89
                 </a>
-                <a href="https://wa.me/905070871789?text=Merhaba,%20AntalyadaKlimaServisi.com.tr%20üzerinden%20ulaştım.%20Klima%20servis%20randevusu%20almak%20istiyorum." target="_blank" class="btn btn-primary-nav">
+                <a href="https://wa.me/905070871789?text=Merhaba,%20AntalyadaKlimaServisi.com.tr%20üzerinden%20ulaştım.%20Klima%20servis%20randevusu%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-primary-nav">
                     <i class="fa-brands fa-whatsapp"></i> Servis Çağır
                 </a>
+                <button type="button" class="nav-toggle" id="navToggle" aria-label="Menüyü aç" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
             </div>
         </div>
     </header>
 
-    <!-- 3. HERO SECTION (DEEP NAVY & CORAL CONTRAST) -->
+    <!-- MOBILE DRAWER -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <nav class="mobile-drawer-links" aria-label="Mobil menü">
+            <a href="#hizmetler">Uygulama Standartları</a>
+            <a href="#fiyatlar">Sabit Fiyat Paketleri</a>
+            <a href="#vitrin">Sıfır &amp; 2. El Klima Vitrini</a>
+            <a href="#sss">Sık Sorulan Sorular</a>
+            <a href="#iletisim">Hizmet Bölgeleri</a>
+        </nav>
+        <a href="tel:05070871789" class="btn btn-hero-primary btn-block">
+            <i class="fa-solid fa-phone"></i> 0507 087 17 89 — Hemen Ara
+        </a>
+    </div>
+
+    <!-- 3. HERO -->
     <section class="hero-clean">
         <div class="container hero-grid">
             <div class="hero-left">
-                <!-- RATING & TRUST BADGE (COMPACT SINGLE-LINE) -->
                 <div class="trust-score-pill">
-                    <span class="stars">✓ 1 Yıl Resmi Garanti</span>
+                    <span class="stars"><i class="fa-solid fa-shield-halved"></i> 1 Yıl Yazılı Garanti</span>
                     <span class="pill-dot">•</span>
-                    <span class="score-text"><strong>30 Dk Müdahale</strong></span>
+                    <span><strong>Aynı Gün Servis</strong></span>
                     <span class="pill-dot">•</span>
-                    <span class="score-text">Faturalı Kurumsal Servis</span>
+                    <span>Faturalı &amp; Sabit Fiyat</span>
                 </div>
 
                 <h1 class="hero-h1">
-                    Antalya'da Garantili Klima Servisi: <span class="hero-accent">1.850 TL Sabit Fiyatla</span>
+                    Antalya'da Temiz, Garantili Klima Servisi: <span class="hero-accent">1.850 TL Sabit Fiyatla</span>
                 </h1>
 
                 <p class="hero-desc">
-                    Evinizi ve duvarlarınızı kirletmeyen özel şeffaf koruma torbası ve anti-bakteriyel ilaçlı yıkama standardı. Orijinal vakumlu gaz dolumu, montaj ve 1 yıl resmi servis garantisi.
+                    Duvarınızı ve koltuklarınızı kirletmeyen şeffaf koruma havuzlu anti-bakteriyel ilaçlı yıkama, vakumlu orijinal R32/R410 gaz dolumu ve yaz-kış verimli çalışan garantili bakım.
                 </p>
 
-                <!-- SINGLE-LINE ICON CHIPS -->
                 <div class="proof-chips-row">
-                    <div class="proof-chip-item">
-                        <i class="fa-solid fa-shield-halved"></i>
-                        <span>1 Yıl Resmi Garanti</span>
-                    </div>
-                    <div class="proof-chip-item">
-                        <i class="fa-solid fa-bolt-lightning"></i>
-                        <span>30 Dk Yerinde Müdahale</span>
-                    </div>
-                    <div class="proof-chip-item">
-                        <i class="fa-solid fa-spray-can-sparkles"></i>
-                        <span>Hijyenik İlaçlı Yıkama</span>
-                    </div>
-                    <div class="proof-chip-item">
-                        <i class="fa-solid fa-file-invoice-dollar"></i>
-                        <span>1.850 TL Net Paket</span>
-                    </div>
+                    <div class="proof-chip-item"><i class="fa-solid fa-shield-halved"></i><span>1 Yıl Parça &amp; İşçilik Garantisi</span></div>
+                    <div class="proof-chip-item"><i class="fa-solid fa-clock"></i><span>Merkez İlçelerde 30 Dk Ulaşım</span></div>
+                    <div class="proof-chip-item"><i class="fa-solid fa-spray-can-sparkles"></i><span>Leke Bırakmayan Koruma Havuzu</span></div>
+                    <div class="proof-chip-item"><i class="fa-solid fa-file-invoice"></i><span>Kapıda Sürprizsiz Net Fiyat</span></div>
                 </div>
 
-                <!-- PRIMARY / SECONDARY CTA HIERARCHY -->
                 <div class="hero-cta-group">
-                    <a href="https://wa.me/905070871789?text=Merhaba,%20Antalya%20klima%20servis%20ve%20bakım%20randevusu%20oluşturmak%20istiyorum." target="_blank" class="btn btn-hero-primary">
+                    <a href="https://wa.me/905070871789?text=Merhaba,%20Antalya%20klima%20servis%20ve%20bakım%20randevusu%20oluşturmak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-hero-primary">
                         <i class="fa-brands fa-whatsapp"></i> WhatsApp ile Randevu Al
                     </a>
                     <a href="tel:05070871789" class="btn btn-hero-secondary">
@@ -211,20 +223,20 @@
                 </div>
             </div>
 
-            <!-- CANLI HIZLI SERVİS SİHİRBAZI -->
+            <!-- PRICE CALCULATOR -->
             <div class="hero-calc-wrapper" id="hesaplayici">
                 <div class="calc-top">
-                    <span class="calc-tag">ŞEFFAF FİYAT HESAPLAYICI</span>
-                    <h3>İhtiyacınızı Seçin</h3>
-                    <p class="calc-sub">Sabit fiyat sözleşmesi & garantili işçilik</p>
+                    <span class="calc-tag">Şeffaf Fiyat Hesaplayıcı</span>
+                    <h3>Servis Ücretinizi Görün</h3>
+                    <p class="calc-sub">İşleminizi ve klima kapasitenizi seçin, net ücreti önceden bilin.</p>
                 </div>
 
                 <form id="klimaForm" class="calc-form-clean">
                     <div class="field-box">
-                        <label for="serviceType"><i class="fa-solid fa-screwdriver-wrench"></i> Servis Türü</label>
+                        <label for="serviceType"><i class="fa-solid fa-screwdriver-wrench"></i> İhtiyacınız Olan İşlem</label>
                         <select id="serviceType" class="select-clean">
-                            <option value="bakim" data-price="1850" selected>İlaçlı Yıkama & Detaylı Bakım — 1.850 TL</option>
-                            <option value="gaz" data-price="2950">R32 / R410 Gaz Dolumu & Kaçak Testi — 2.950 TL</option>
+                            <option value="bakim" data-price="1850" selected>İlaçlı Yıkama &amp; Detaylı Bakım — 1.850 TL</option>
+                            <option value="gaz" data-price="2950">R32 / R410 Gaz Dolumu &amp; Kaçak Testi — 2.950 TL</option>
                             <option value="montaj" data-price="4499">Klima Montajı / Demonte Paket — 4.499 TL</option>
                         </select>
                     </div>
@@ -232,408 +244,453 @@
                     <div class="field-box">
                         <label for="klimaBtu"><i class="fa-solid fa-snowflake"></i> Klima Kapasitesi (BTU)</label>
                         <select id="klimaBtu" class="select-clean">
-                            <option value="9000-12000" selected>9.000 - 12.000 BTU (Oda / Ev Kliması)</option>
-                            <option value="18000">18.000 BTU (Salon Kliması — +250 TL)</option>
-                            <option value="24000">24.000 BTU (Büyük Salon — +400 TL)</option>
-                            <option value="ticari">Ticari / Inverter Salon (+800 TL)</option>
+                            <option value="9000-12000" selected>9.000 – 12.000 BTU (Oda / Ev Kliması)</option>
+                            <option value="18000">18.000 BTU (Salon Kliması · +250 TL)</option>
+                            <option value="24000">24.000 BTU (Büyük Salon · +400 TL)</option>
+                            <option value="ticari">Ticari / Salon Tipi (+800 TL)</option>
                         </select>
                     </div>
 
                     <div class="field-box">
                         <label for="districtSelect"><i class="fa-solid fa-location-dot"></i> Bulunduğunuz İlçe</label>
                         <select id="districtSelect" class="select-clean">
-                            <option value="muratpasa" selected>Muratpaşa (30 Dk Servis)</option>
-                            <option value="kepez">Kepez (30 Dk Servis)</option>
-                            <option value="konyaalti">Konyaaltı (30 Dk Servis)</option>
-                            <option value="dosemealti">Döşemealtı (45 Dk Servis)</option>
-                            <option value="diğer">Alanya / Kemer / Serik</option>
+                            <option value="muratpasa" selected>Muratpaşa (Aynı Gün · ~30 Dk)</option>
+                            <option value="kepez">Kepez (Aynı Gün · ~30 Dk)</option>
+                            <option value="konyaalti">Konyaaltı (Aynı Gün · ~30 Dk)</option>
+                            <option value="dosemealti">Döşemealtı (~45 Dk · +200 TL)</option>
+                            <option value="diğer">Alanya / Kemer / Serik (+400 TL)</option>
                         </select>
                     </div>
 
                     <div class="price-output-box">
-                        <span class="out-title">Tahmini Servis Bedeli:</span>
+                        <span class="out-title">Tahmini Servis Ücreti</span>
                         <div class="out-amount" id="totalKlimaPrice">1.850 TL</div>
-                        <span class="out-sub"><i class="fa-solid fa-circle-check"></i> 1 Yıl Garanti & İlaçlı Hijyen Temizlik Dahil</span>
+                        <span class="out-sub"><i class="fa-solid fa-circle-check"></i> 1 Yıl Garanti &amp; Temiz Uygulama Dahil</span>
                     </div>
 
                     <button type="button" id="btnCallKlimaMaster" class="btn btn-hero-primary btn-block">
-                        <i class="fa-brands fa-whatsapp"></i> Bu Fiyatla Randevu Oluştur
+                        <i class="fa-brands fa-whatsapp"></i> Bu Fiyatla Servis Randevusu Al
                     </button>
                 </form>
             </div>
         </div>
     </section>
 
-    <!-- 4. REAL VISUAL PROOF SHOWCASE -->
-    <section class="section visual-proof-section">
+    <!-- 4. SERVICE STANDARDS -->
+    <section class="section section-surface" id="hizmetler">
         <div class="container">
-            <div class="section-title text-center">
-                <span class="section-badge">UYGULAMA STANDARTLARI</span>
-                <h2>Gerçek Hizmet ve Şeffaf Uygulama</h2>
-                <p>Antalya genelinde belgeli teknisyenlerimiz ve dijital test ekipmanlarımızla standart üstü hizmet.</p>
+            <div class="section-title text-center reveal">
+                <span class="section-badge">Uygulama Standartları</span>
+                <h2>Evinizi Kirletmeden, Ölçümlü ve Garantili Servis</h2>
+                <p>Hem yazın soğutma hem kışın ısıtma verimini artıran eksiksiz bakım, kaçak tespiti ve montaj hizmeti.</p>
             </div>
 
             <div class="visual-grid">
-                <div class="visual-card">
+                <article class="visual-card reveal">
                     <div class="visual-img-wrap">
-                        <img src="images/klima_yikama.jpg" alt="İlaçlı Klima Yıkama" class="visual-img" loading="lazy">
-                        <div class="visual-overlay"></div>
+                        <img src="images/klima_yikama.jpg" alt="İlaçlı Klima Yıkama Antalya" class="visual-img" loading="lazy" decoding="async">
                     </div>
                     <div class="visual-info">
-                        <span class="visual-tag"><i class="fa-solid fa-soap"></i> Hijyenik Koruma Havuzu</span>
-                        <h3>Evinizi Kirletmeyen İlaçlı Yıkama</h3>
-                        <p>Klimanın altına özel şeffaf havuzlu torba takıyoruz. Duvarda leke bırakmadan mikrop ve bakterileri temizliyoruz.</p>
+                        <span class="visual-tag"><i class="fa-solid fa-soap"></i> Şeffaf Koruma Havuzu</span>
+                        <h3>Duvarı Kirletmeyen İlaçlı Yıkama</h3>
+                        <p>Klimanın altına özel su toplama torbası kuruyoruz; kötü koku, küf ve bakterileri evinizde tek damla iz bırakmadan temizliyoruz.</p>
                     </div>
-                </div>
+                </article>
 
-                <div class="visual-card">
+                <article class="visual-card reveal">
                     <div class="visual-img-wrap">
-                        <img src="images/klima_gaz_dolumu.jpg" alt="Gaz Dolumu ve Kaçak Testi" class="visual-img" loading="lazy">
-                        <div class="visual-overlay"></div>
+                        <img src="images/klima_gaz_dolumu.jpg" alt="Klima Gaz Dolumu ve Kaçak Testi Antalya" class="visual-img" loading="lazy" decoding="async">
                     </div>
                     <div class="visual-info">
                         <span class="visual-tag"><i class="fa-solid fa-gauge-high"></i> Orijinal R32 / R410 Gaz</span>
-                        <h3>Orijinal Gaz Dolumu & Kaçak Testi</h3>
-                        <p>Dijital manometre ile kaçak noktasını tespit edip vakumluyoruz. Orijinal gaz basarak ilk günkü gibi soğutma sağlıyoruz.</p>
+                        <h3>Vakumlu Gaz Dolumu &amp; Kaçak Tespiti</h3>
+                        <p>Dijital manometreyle basınç ve kaçak kontrolü yapıyoruz. Kaçağı onarmadan gaz basmıyor, orijinal gazla ilk günkü verimi sağlıyoruz.</p>
                     </div>
-                </div>
+                </article>
 
-                <div class="visual-card">
+                <article class="visual-card reveal">
                     <div class="visual-img-wrap">
-                        <img src="images/klima_vitrin_inverter.jpg" alt="Sıfır ve 2. El Klima Satışı" class="visual-img" loading="lazy">
-                        <div class="visual-overlay"></div>
+                        <img src="images/klima_vitrin_inverter.jpg" alt="Sıfır ve 2. El Garantili Klima Satışı" class="visual-img" loading="lazy" decoding="async">
                     </div>
                     <div class="visual-info">
-                        <span class="visual-tag"><i class="fa-solid fa-shield-check"></i> 1 Yıl Revizyon Garantisi</span>
-                        <h3>Sıfır & 2. El Garantili Klima Satışı</h3>
-                        <p>Daikin, Mitsubishi, Beko, Arçelik sıfır kutulu modeller ve 1 yıl garantili revizyonlu 2. el klimalar.</p>
+                        <span class="visual-tag"><i class="fa-solid fa-shield-halved"></i> Garantili Cihazlar</span>
+                        <h3>Sıfır &amp; Revizyonlu 2. El Klima Satışı</h3>
+                        <p>Daikin, Mitsubishi, Beko ve Arçelik sıfır kutulu cihazların yanı sıra tüm bakımları yapılmış 1 yıl garantili 2. el klimalar.</p>
                     </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PROCESS -->
+    <section class="section section-canvas">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="section-badge">Hızlı Servis Süreci</span>
+                <h2>3 Adımda Sorunsuz Klima Servisi</h2>
+                <p>Randevudan teslimata kadar şeffaf fiyat ve temiz işçilik.</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-card reveal">
+                    <div class="process-num">01</div>
+                    <h3>Talep &amp; Ön Bilgi</h3>
+                    <p>WhatsApp veya telefonla klimanızın durumunu iletin; ekip gelmeden önce net işlem ücretini öğrenin.</p>
+                </div>
+                <div class="process-card reveal">
+                    <div class="process-num">02</div>
+                    <h3>Hızlı Adrese Varış</h3>
+                    <p>Mobil servis aracımız koruma örtüsü, yıkama havuzu ve dijital ölçüm cihazlarıyla randevu saatinde kapınızda olur.</p>
+                </div>
+                <div class="process-card reveal">
+                    <div class="process-num">03</div>
+                    <h3>Test &amp; 1 Yıl Garanti</h3>
+                    <p>Bakım, gaz veya montaj sonrası cihazın sıcaklık/basınç değerleri test edilip 1 yıl yazılı servis garantisiyle teslim edilir.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 4.5 NASIL ÇALIŞIR? (TIMELINE ADIMLARI) -->
-    <section class="section process-section">
+    <!-- 6. PRICING PACKAGES -->
+    <section class="section section-surface" id="fiyatlar">
         <div class="container">
-            <div class="section-title text-center">
-                <span class="section-badge">HIZLI SERVİS SÜRECİ</span>
-                <h2>3 Adımda Kolay ve Garantili Servis</h2>
-                <p>30 dakikada adrese ulaşım, temiz işçilik ve 1 yıl garantili teslimat.</p>
-            </div>
-            
-            <div class="timeline-wrapper">
-                <div class="timeline-line"></div>
-                <div class="process-grid">
-                    <div class="process-card">
-                        <div class="process-num">01</div>
-                        <h3>Talep & Net Fiyat</h3>
-                        <p>Klimanızın markasını ve arıza durumunu iletin, sürpriz olmadan anında net fiyat aralığını öğrenin.</p>
-                    </div>
-                    <div class="process-card">
-                        <div class="process-num">02</div>
-                        <h3>30 Dk'da Adrese Varış</h3>
-                        <p>Mobil servis ekibimiz dijital test ekipmanı ve hijyenik koruma havuzuyla kapınıza gelir.</p>
-                    </div>
-                    <div class="process-card">
-                        <div class="process-num">03</div>
-                        <h3>Buz Gibi Soğutma & Garanti</h3>
-                        <p>İlaçlı yıkama veya gaz dolumu tamamlanır, cihaz test edilip 1 yıl servis garantisiyle teslim edilir.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. ŞEFFAF FİYAT PAKETLERİ -->
-    <section class="section pricing-clean-section" id="fiyatlar">
-        <div class="container">
-            <div class="section-title text-center">
-                <span class="section-badge">ŞEFFAF FİYAT LİSTESİ</span>
-                <h2>Antalya Sabit Fiyatlı Servis Paketleri</h2>
-                <p>Tüm bakım ve montaj işlemlerimiz standart sözleşmeli ve 1 yıl parça-işçilik garantilidir.</p>
+            <div class="section-title text-center reveal">
+                <span class="section-badge">Şeffaf Fiyat Listesi</span>
+                <h2>Antalya Sabit Fiyatlı Klima Servis Paketleri</h2>
+                <p>Her pakette yapılan işlem kalem kalem bellidir; onayınız olmadan ekstra ücret eklenmez.</p>
             </div>
 
             <div class="pack-grid">
-                <!-- PACK 1 -->
-                <div class="pack-box">
+                <div class="pack-box reveal">
                     <div class="pack-top">
-                        <span class="pack-category">PERİYODİK BAKIM</span>
+                        <span class="pack-category">Periyodik Bakım</span>
                         <h3>Detaylı İlaçlı Yıkama</h3>
-                        <p>Kötü kokuları ve bakterileri yok eden anti-bakteriyel kimyasal yıkanma.</p>
+                        <p>Kötü koku, toz ve düşük üflemeyi gideren tam kapsamlı hijyen bakımı.</p>
                         <div class="pack-price">1.850 <span>TL</span></div>
                     </div>
                     <ul class="pack-bullets">
-                        <li><i class="fa-solid fa-check"></i> İç Ünite Anti-Bakteriyel Yıkama</li>
-                        <li><i class="fa-solid fa-check"></i> Dış Ünite Serpantin Temizliği</li>
+                        <li><i class="fa-solid fa-check"></i> İç Ünite Anti-Bakteriyel İlaçlı Yıkama</li>
+                        <li><i class="fa-solid fa-check"></i> Dış Ünite Serpantin &amp; Fan Temizliği</li>
                         <li><i class="fa-solid fa-check"></i> Drenaj ve Su Tahliye Kanalı Açma</li>
-                        <li><i class="fa-solid fa-check"></i> Gaz Basınç Ölçümü & Kaçak Kontrolü</li>
-                        <li><i class="fa-solid fa-check"></i> Enerji Tasarrufu A++ Performans</li>
+                        <li><i class="fa-solid fa-check"></i> Gaz Basınç Ölçümü &amp; Kaçak Kontrolü</li>
+                        <li><i class="fa-solid fa-check"></i> Daha Az Elektrik Tüketimi &amp; Temiz Hava</li>
                     </ul>
-                    <a href="https://wa.me/905070871789?text=Merhaba,%20web%20sitenizden%20ulaştım.%201.850%20TL'lik%20ilaçlı%20klima%20bakımı%20randevusu%20istiyorum." target="_blank" class="btn btn-pack-outline btn-block">
-                        Randevu Talebi
-                    </a>
+                    <a href="https://wa.me/905070871789?text=Merhaba,%20web%20sitenizden%20ulaştım.%201.850%20TL'lik%20ilaçlı%20klima%20bakımı%20randevusu%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-pack-outline btn-block">Randevu Al</a>
                 </div>
 
-                <!-- PACK 2 (POPULAR / ELEVATED) -->
-                <div class="pack-box popular">
-                    <div class="pop-ribbon"><i class="fa-solid fa-fire"></i> EN ÇOK TERCİH EDİLEN</div>
+                <div class="pack-box popular reveal">
+                    <div class="pop-ribbon">EN ÇOK TERCİH EDİLEN</div>
                     <div class="pack-top">
-                        <span class="pack-category">GAZ & ONARIM</span>
-                        <h3>R32 / R410 Gaz Dolumu & Tamir</h3>
-                        <p>Sıcak üfleyen klimalar için vakumlu orijinal gaz dolumu ve kaçak tamiri.</p>
+                        <span class="pack-category">Gaz &amp; Onarım</span>
+                        <h3>R32 / R410 Gaz Dolumu</h3>
+                        <p>İyi soğutmayan veya ısıtmayan klimalar için kaçak testi ve orijinal gaz şarjı.</p>
                         <div class="pack-price">2.950 <span>TL</span></div>
                     </div>
                     <ul class="pack-bullets">
-                        <li><i class="fa-solid fa-check"></i> Dijital Kaçak Tespiti & Kaynak</li>
-                        <li><i class="fa-solid fa-check"></i> Orijinal R32 / R410 Soğutucu Gaz</li>
-                        <li><i class="fa-solid fa-check"></i> Kompresör & Vakumlama Testi</li>
-                        <li><i class="fa-solid fa-check"></i> Kapasitör & Kart Elektrik Ölçümü</li>
-                        <li><i class="fa-solid fa-check"></i> 1 Yıl Sızdırmazlık Garantisi</li>
+                        <li><i class="fa-solid fa-check"></i> Dijital Kaçak Tespiti &amp; Rekor Kontrolü</li>
+                        <li><i class="fa-solid fa-check"></i> Orijinal R32 / R410A Soğutucu Gaz</li>
+                        <li><i class="fa-solid fa-check"></i> Vakumlama &amp; Kompresör Performans Testi</li>
+                        <li><i class="fa-solid fa-check"></i> Kapasitör &amp; Elektronik Kart Ölçümü</li>
+                        <li><i class="fa-solid fa-check"></i> 1 Yıl Yazılı Sızdırmazlık Garantisi</li>
                     </ul>
-                    <a href="https://wa.me/905070871789?text=Merhaba,%20web%20sitenizden%20ulaştım.%202.950%20TL'lik%20klima%20gaz%20dolumu%20istiyorum." target="_blank" class="btn btn-pack-primary btn-block">
-                        <i class="fa-brands fa-whatsapp"></i> Servis Talebi Oluştur
-                    </a>
+                    <a href="https://wa.me/905070871789?text=Merhaba,%20web%20sitenizden%20ulaştım.%202.950%20TL'lik%20klima%20gaz%20dolumu%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-pack-primary btn-block"><i class="fa-brands fa-whatsapp"></i> Servis Talebi Oluştur</a>
                 </div>
 
-                <!-- PACK 3 -->
-                <div class="pack-box">
+                <div class="pack-box reveal">
                     <div class="pack-top">
-                        <span class="pack-category">DEMONTAJ & MONTAJ</span>
-                        <h3>Komple Montaj & Demontaj</h3>
-                        <p>Söküm, nakliye, yeni adrese montaj ve ilk bakım dahil anahtar teslim paket.</p>
+                        <span class="pack-category">Söküm &amp; Kurulum</span>
+                        <h3>Komple Montaj &amp; Demontaj</h3>
+                        <p>Gazı koruyarak söküm, yeni adrese kurulum, vakumlama ve çalıştırma.</p>
                         <div class="pack-price">4.499 <span>TL</span></div>
                     </div>
                     <ul class="pack-bullets">
                         <li><i class="fa-solid fa-check"></i> Eski Adresten Gazı Hapsederek Söküm</li>
-                        <li><i class="fa-solid fa-check"></i> Yeni Adrese Ulaşım ve Duvar Delimi</li>
-                        <li><i class="fa-solid fa-check"></i> Bakır Borulama & Vakumlama</li>
-                        <li><i class="fa-solid fa-check"></i> Dış Ünite Konsol & İzolasyon</li>
-                        <li><i class="fa-solid fa-check"></i> İlk Çalıştırma & İlaçlı Yıkama Hediye</li>
+                        <li><i class="fa-solid fa-check"></i> Yeni Adreste Terazili İç/Dış Ünite Montajı</li>
+                        <li><i class="fa-solid fa-check"></i> Bakır Borulama, İzolasyon &amp; Vakumlama</li>
+                        <li><i class="fa-solid fa-check"></i> Dış Ünite Konsol &amp; Titreşim Takozu</li>
+                        <li><i class="fa-solid fa-check"></i> İlk Çalıştırma &amp; Filtre Temizliği Dahil</li>
                     </ul>
-                    <a href="https://wa.me/905070871789?text=Merhaba,%20web%20sitenizden%20ulaştım.%204.499%20TL'lik%20komple%20klima%20montaj%20paketini%20istiyorum." target="_blank" class="btn btn-pack-outline btn-block">
-                        Montaj Talebi
-                    </a>
+                    <a href="https://wa.me/905070871789?text=Merhaba,%20web%20sitenizden%20ulaştım.%204.499%20TL'lik%20komple%20klima%20montaj%20paketini%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-pack-outline btn-block">Montaj Talebi</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 5.5 SIFIR & 2. EL GARANTİLİ KLİMA SATIŞ VİTRİNİ -->
-    <section class="section store-section" id="vitrin">
+    <!-- 7. STORE SHOWCASE -->
+    <section class="section section-canvas" id="vitrin">
         <div class="container">
-            <div class="section-title text-center">
-                <span class="section-badge">KLİMA SATIŞ VİTRİNİ</span>
-                <h2>1 Yıl Garantili Sıfır & 2. El Klima Satışı</h2>
-                <p>Revizyonu, bakımı ve gaz dolumu tamamlanmış garantili cihazlar.</p>
+            <div class="section-title text-center reveal">
+                <span class="section-badge">Klima Satış Vitrini</span>
+                <h2>1 Yıl Garantili Sıfır &amp; Revizyonlu 2. El Klimalar</h2>
+                <p>Tüm bakımları, temizliği ve gaz kontrolleri tamamlanmış, montaja hazır cihaz seçenekleri.</p>
             </div>
 
             <div class="visual-grid">
-                <!-- UYGUN 2. EL KLİMA -->
-                <div class="visual-card">
+                <article class="visual-card reveal">
                     <div class="visual-img-wrap">
-                        <img src="images/klima_vitrin_inverter.jpg" alt="2. El Temiz İnverter Klima" class="visual-img" loading="lazy">
-                        <div class="visual-overlay"></div>
+                        <img src="images/klima_vitrin_inverter.jpg" alt="2. El Revizyonlu İnverter Klima" class="visual-img" loading="lazy" decoding="async">
                     </div>
                     <div class="visual-info">
-                        <span class="visual-tag"><i class="fa-solid fa-circle-check"></i> 1 YIL GARANTİLİ</span>
+                        <span class="visual-tag"><i class="fa-solid fa-circle-check"></i> 1 Yıl Garantili</span>
                         <h3>2. El Revizyonlu İnverter Klima</h3>
-                        <p>9.000 - 12.000 BTU Arçelik/Beko. Tüm bakımları ve gaz şarjı yapılmış montaja hazır.</p>
+                        <p>9.000 – 12.000 BTU Arçelik / Beko. Bakımları ve gaz şarjı tamamlanmış, montaja hazır temiz cihazlar.</p>
                         <div class="store-bottom-row">
                             <span class="store-price">7.499 TL</span>
-                            <a href="https://wa.me/905070871789?text=Merhaba,%202.el%207.499%20TL'lik%20garantili%20klima%20satışı%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" class="btn btn-store-buy">Satın Al</a>
+                            <a href="https://wa.me/905070871789?text=Merhaba,%202.el%207.499%20TL'lik%20garantili%20klima%20satışı%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-store-buy">Bilgi Al</a>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- 2. EL SALON TİPİ / BÜYÜK KLİMA -->
-                <div class="visual-card popular-store">
+                <article class="visual-card popular-store reveal">
                     <div class="visual-img-wrap">
-                        <img src="images/klima_salon_tipi.jpg" alt="2. El Salon Tipi Klima" class="visual-img" loading="lazy">
-                        <div class="visual-overlay"></div>
+                        <img src="images/klima_salon_tipi.jpg" alt="2. El 18000 24000 BTU Salon Kliması" class="visual-img" loading="lazy" decoding="async">
                     </div>
                     <div class="visual-info">
-                        <span class="visual-tag"><i class="fa-solid fa-star"></i> SALON & İŞ YERİ</span>
-                        <h3>18.000 - 24.000 BTU 2. El Klima</h3>
-                        <p>Geniş salonlar ve iş yerleri için 1 yıl garantili revizyonlu güçlü cihazlar.</p>
+                        <span class="visual-tag"><i class="fa-solid fa-star"></i> Salon &amp; İş Yeri</span>
+                        <h3>18.000 – 24.000 BTU 2. El Klima</h3>
+                        <p>Geniş salonlar, ofisler ve dükkanlar için 1 yıl garantili güçlü inverter klima seçenekleri.</p>
                         <div class="store-bottom-row">
                             <span class="store-price price-orange">12.999 TL</span>
-                            <a href="https://wa.me/905070871789?text=Merhaba,%202.el%2012.999%20TL'lik%2018k-24k%20BTU%20klima%20satışı%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" class="btn btn-store-buy">Satın Al</a>
+                            <a href="https://wa.me/905070871789?text=Merhaba,%202.el%2012.999%20TL'lik%2018k-24k%20BTU%20klima%20satışı%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-store-buy">Bilgi Al</a>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- SIFIR KUTULU İNVERTER KLİMA -->
-                <div class="visual-card">
+                <article class="visual-card reveal">
                     <div class="visual-img-wrap">
-                        <img src="images/klima_sifir_kutu.jpg" alt="Sıfır Kutulu İnverter Klima" class="visual-img" loading="lazy">
-                        <div class="visual-overlay"></div>
+                        <img src="images/klima_sifir_kutu.jpg" alt="Sıfır Kutulu A++ İnverter Klima" class="visual-img" loading="lazy" decoding="async">
                     </div>
                     <div class="visual-info">
-                        <span class="visual-tag"><i class="fa-solid fa-box"></i> SIFIR FATURALI</span>
+                        <span class="visual-tag"><i class="fa-solid fa-box"></i> Sıfır Faturalı</span>
                         <h3>Sıfır Daikin / Beko A++ Klima</h3>
-                        <p>Fabrika kutusunda, 3 Yıl Yetkili Servis Garantili, A++ enerji tasarruflu modeller.</p>
+                        <p>Kapalı fabrika kutusunda, 3 yıl üretici garantili, yaz-kış düşük elektrik yakan A++ modeller.</p>
                         <div class="store-bottom-row">
                             <span class="store-price">18.500 TL'den</span>
-                            <a href="https://wa.me/905070871789?text=Merhaba,%20sıfır%20kutulu%20klima%20modelleriniz%20ve%20fiyatları%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" class="btn btn-store-outline">Modeller</a>
+                            <a href="https://wa.me/905070871789?text=Merhaba,%20sıfır%20kutulu%20klima%20modelleriniz%20ve%20fiyatları%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-store-outline">Modeller</a>
                         </div>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- 5.6 MID-PAGE "KARARSIZ MISIN?" GERİLLA DÖNÜŞÜM KUTUSU -->
-    <section class="section" style="background: #0F2C4C; color: white; padding: 40px 0;">
+    <!-- 8. VIDEO DIAGNOSIS BANNER -->
+    <section class="consult-section">
         <div class="container">
-            <div style="background: rgba(255,255,255,0.06); border: 2px solid #FF5A36; border-radius: 16px; padding: 32px 24px; display: flex; flex-direction: column; gap: 20px; align-items: center; text-align: center;">
-                <span class="section-badge" style="background: #FF5A36; color: white; border: none; margin-bottom: 0;">5 DAKİKADA ÜCRETSİZ ARIZA TESPİTİ</span>
-                <h3 style="color: white; font-size: 1.4rem; font-weight: 800; margin: 0;">Klimanız Soğutmuyor, Su Damlatıyor veya Ses mi Yapıyor?</h3>
-                <p style="color: #CBD5E1; font-size: 0.95rem; max-width: 650px; margin: 0; line-height: 1.6;">
-                    Klimanızın arıza anını WhatsApp'tan kısa bir video veya ses kaydı olarak gönderin; uzman teknisyenimiz 5 dakika içinde arıza teşhisini ve net onarım tutarını çıkarsın.
-                </p>
-                <a href="https://wa.me/905070871789?text=Merhaba,%20klimamın%20arıza%20video/sesini%20iletiyorum.%20Ücretsiz%20arıza%20tespiti%20ve%20fiyat%20öğrenmek%20istiyorum." target="_blank" class="btn btn-hero-primary" style="font-size: 0.95rem; padding: 14px 28px;">
-                    <i class="fa-brands fa-whatsapp"></i> Video / Ses Gönder & Arıza Tespiti Al
+            <div class="consult-card reveal">
+                <div class="consult-copy">
+                    <span class="section-badge" style="background: rgba(56,189,248,0.16); color: #7DD3FC; border-color: rgba(125,211,252,0.3);">Ücretsiz Ön Arıza Tespiti</span>
+                    <h3>Klimanız Su Damlatıyor, Ses Yapıyor veya Verimli Çalışmıyor mu?</h3>
+                    <p>Klimanın arıza kodunu veya 10 saniyelik kısa videosunu WhatsApp'tan atın; teknisyenimiz gelmeden önce sorunun sebebini ve tahmini ücretini hemen söylesin.</p>
+                </div>
+                <a href="https://wa.me/905070871789?text=Merhaba,%20klimamın%20arıza%20video/kodunu%20iletiyorum.%20Ücretsiz%20ön%20tespit%20ve%20fiyat%20öğrenmek%20istiyorum." target="_blank" rel="noopener noreferrer" class="btn btn-hero-primary">
+                    <i class="fa-brands fa-whatsapp"></i> Video Gönder &amp; Tespit Al
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- 5.7 BİZ VS KORSAN SERVİSLER (KARŞILAŞTIRMA MATRİSİ) -->
-    <section class="section" style="background: #FFFFFF; border-bottom: 1px solid #E2E8F0;">
+    <!-- 9. COMPARISON -->
+    <section class="section section-surface">
         <div class="container">
-            <div class="section-title text-center">
-                <span class="section-badge">GÜVENCE VE KALİTE</span>
-                <h2>Neden Nova Klima? (Farkımız Nedir?)</h2>
-                <p>Antalya'da kurumsal garantili klima servisi ile merdiven altı servislerin karşılaştırması.</p>
+            <div class="section-title text-center reveal">
+                <span class="section-badge">Güvence &amp; Kalite</span>
+                <h2>Neden Faturalı ve Garantili Klima Servisi?</h2>
+                <p>Klima bakımı ve gaz dolumu doğru yapılmadığında cihazın ömrünü kısaltır ve faturayı artırır.</p>
             </div>
 
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
-                <div style="background: #F0FDF4; border: 2px solid #16A34A; border-radius: 16px; padding: 24px;">
-                    <div style="display: flex; align-items: center; gap: 8px; color: #16A34A; font-weight: 800; font-size: 1.05rem; margin-bottom: 16px;">
-                        <i class="fa-solid fa-circle-check"></i> NOVA KLİMA SERVİSİ
-                    </div>
-                    <ul style="display: flex; flex-direction: column; gap: 12px; font-size: 0.88rem; color: #1E293B; font-weight: 600;">
-                        <li style="display: flex; gap: 8px;"><i class="fa-solid fa-check" style="color: #16A34A; margin-top: 3px;"></i> 1.850 TL sabit fiyat sözleşmesi (Kapıda sürpriz fatura yok)</li>
-                        <li style="display: flex; gap: 8px;"><i class="fa-solid fa-check" style="color: #16A34A; margin-top: 3px;"></i> 1 Yıl resmi yazılı parça & servis işçilik garantisi</li>
-                        <li style="display: flex; gap: 8px;"><i class="fa-solid fa-check" style="color: #16A34A; margin-top: 3px;"></i> Özel şeffaf koruma torbası ile duvar ve parke temiz kalır</li>
-                        <li style="display: flex; gap: 8px;"><i class="fa-solid fa-check" style="color: #16A34A; margin-top: 3px;"></i> Orijinal sertifikalı R32 / R410 vakumlu gaz dolumu</li>
+            <div class="compare-grid">
+                <div class="compare-card standard reveal">
+                    <div class="compare-head"><i class="fa-solid fa-circle-check"></i> Nova Klima Servis Standardı</div>
+                    <ul class="compare-list">
+                        <li><i class="fa-solid fa-check"></i> 1.850 TL sabit bakım ücreti — kapıda sürpriz fiyat çıkarılmaz</li>
+                        <li><i class="fa-solid fa-check"></i> Yapılan bakım, gaz ve parça işlemlerinde 1 yıl yazılı garanti</li>
+                        <li><i class="fa-solid fa-check"></i> Şeffaf koruma havuzuyla duvar, perde ve parkeler tamamen temiz kalır</li>
+                        <li><i class="fa-solid fa-check"></i> Orijinal R32 / R410A gaz ve dijital vakumlama ile cihaz ömrü korunur</li>
                     </ul>
                 </div>
 
-                <div style="background: #FEF2F2; border: 1.5px solid #FCA5A5; border-radius: 16px; padding: 24px;">
-                    <div style="display: flex; align-items: center; gap: 8px; color: #DC2626; font-weight: 800; font-size: 1.05rem; margin-bottom: 16px;">
-                        <i class="fa-solid fa-circle-xmark"></i> MERDİVEN ALTI SERVİSLER
-                    </div>
-                    <ul style="display: flex; flex-direction: column; gap: 12px; font-size: 0.88rem; color: #475569; font-weight: 500;">
-                        <li style="display: flex; gap: 8px;"><i class="fa-solid fa-xmark" style="color: #DC2626; margin-top: 3px;"></i> Kapıda "gazı bitmiş, kartı yanmış" denilerek şişirilen faturalar</li>
-                        <li style="display: flex; gap: 8px;"><i class="fa-solid fa-xmark" style="color: #DC2626; margin-top: 3px;"></i> Garantisiz sözlü vaatler, işlem sonrası ulaşılamayan telefonlar</li>
-                        <li style="display: flex; gap: 8px;"><i class="fa-solid fa-xmark" style="color: #DC2626; margin-top: 3px;"></i> Duvarları ve halıları kirleten özensiz spreyleme</li>
-                        <li style="display: flex; gap: 8px;"><i class="fa-solid fa-xmark" style="color: #DC2626; margin-top: 3px;"></i> Seyreltilmiş ucuz gaz (kompresör yakma riski)</li>
+                <div class="compare-card traditional reveal">
+                    <div class="compare-head"><i class="fa-solid fa-circle-info"></i> Kayıt Dışı Servis Riskleri</div>
+                    <ul class="compare-list">
+                        <li><i class="fa-solid fa-minus"></i> Kapıda "kart yanmış / gaz bitmiş" diyerek başta konuşulanın 2–3 katı fatura</li>
+                        <li><i class="fa-solid fa-minus"></i> Yazılı garanti belgesi olmadan işlem sonrası telefona çıkmayan ekipler</li>
+                        <li><i class="fa-solid fa-minus"></i> Koruma torbasız püskürtme ile duvarda ve eşyalarda oluşan kirli su lekeleri</li>
+                        <li><i class="fa-solid fa-minus"></i> Kaçak onarmadan basılan kalitesiz gaz yüzünden kompresör arızası</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 5.8 DOĞRULANMIŞ ANTALYA MÜŞTERİ YORUMLARI -->
-    <section class="section" style="background: #F8FAFC; border-bottom: 1px solid #E2E8F0;">
+    <!-- 10. REVIEWS -->
+    <section class="section section-canvas">
         <div class="container">
-            <div class="section-title text-center">
-                <span class="section-badge">MÜŞTERİ DENEYİMİ</span>
-                <h2>Antalyalı Müşterilerimizin Yorumları</h2>
-                <p>Google haritalar ve servis sonrası doğrulanan gerçek kullanıcı geri bildirimleri.</p>
+            <div class="section-title text-center reveal">
+                <span class="section-badge">Müşteri Deneyimleri</span>
+                <h2>Antalya'da Hizmet Verdiğimiz Müşterilerimiz</h2>
             </div>
 
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
-                <div style="background: white; border: 1.5px solid #E2E8F0; border-radius: 16px; padding: 22px; box-shadow: 0 4px 12px rgba(0,0,0,0.04);">
-                    <div style="color: #FBBF24; font-size: 0.85rem; margin-bottom: 8px;">★★★★★ <strong>5.0</strong></div>
-                    <p style="font-size: 0.88rem; color: #334155; line-height: 1.6; margin-bottom: 14px;">
-                        "Muratpaşa'daki evimize 35 dakikada geldiler. İlaçlı yıkama yaptılar, koruma havuzu taktıkları için duvara tek damla su sıçramadı. Klima ilk günkü gibi buz üflüyor."
-                    </p>
-                    <div style="font-weight: 800; font-size: 0.88rem; color: #0F2C4C;">Murat K.</div>
-                    <div style="font-size: 0.76rem; color: #64748B;">Muratpaşa / Şirinyalı — Ev Sahibi</div>
+            <div class="reviews-grid">
+                <div class="review-card reveal">
+                    <div>
+                        <div class="review-stars" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+                        <p class="review-text">"Muratpaşa'daki evimize 35 dakikada geldiler. Koruma havuzu taktıkları için duvara tek damla su sıçramadı. Klima ilk günkü gibi sessiz ve temiz üflüyor."</p>
+                    </div>
+                    <div class="review-author">
+                        <strong>Murat K.</strong>
+                        <span>Muratpaşa / Şirinyalı — İlaçlı Yıkama</span>
+                    </div>
                 </div>
 
-                <div style="background: white; border: 1.5px solid #E2E8F0; border-radius: 16px; padding: 22px; box-shadow: 0 4px 12px rgba(0,0,0,0.04);">
-                    <div style="color: #FBBF24; font-size: 0.85rem; margin-bottom: 8px;">★★★★★ <strong>5.0</strong></div>
-                    <p style="font-size: 0.88rem; color: #334155; line-height: 1.6; margin-bottom: 14px;">
-                        "Konyaaltı'nda sıcakların ortasında klima sıcak üflemeye başlamıştı. R32 gaz dolumu ve kaçak tamiri yaptılar. 1 yıl yazılı garanti verdiler, çok memnunuz."
-                    </p>
-                    <div style="font-weight: 800; font-size: 0.88rem; color: #0F2C4C;">Selin A.</div>
-                    <div style="font-size: 0.76rem; color: #64748B;">Konyaaltı / Liman — Daire Sakini</div>
+                <div class="review-card reveal">
+                    <div>
+                        <div class="review-stars" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+                        <p class="review-text">"Konyaaltı'nda klima verimsiz çalışmaya başlamıştı. Dijital cihazla kaçağı bulup onardılar, R32 gaz dolumu yapıp 1 yıl yazılı garanti verdiler."</p>
+                    </div>
+                    <div class="review-author">
+                        <strong>Selin A.</strong>
+                        <span>Konyaaltı / Liman — Gaz Dolumu &amp; Kaçak Onarımı</span>
+                    </div>
                 </div>
 
-                <div style="background: white; border: 1.5px solid #E2E8F0; border-radius: 16px; padding: 22px; box-shadow: 0 4px 12px rgba(0,0,0,0.04);">
-                    <div style="color: #FBBF24; font-size: 0.85rem; margin-bottom: 8px;">★★★★★ <strong>5.0</strong></div>
-                    <p style="font-size: 0.88rem; color: #334155; line-height: 1.6; margin-bottom: 14px;">
-                        "Ofisimiz için 18.000 BTU 2. el revizyonlu inverter klima aldık. Montajını da aynı gün kusursuz yaptılar. Esnaflıkları ve şeffaf fiyatları için tebrik ederim."
-                    </p>
-                    <div style="font-weight: 800; font-size: 0.88rem; color: #0F2C4C;">Burak Ö.</div>
-                    <div style="font-size: 0.76rem; color: #64748B;">Kepez / Fabrikalar — İşletmeci</div>
+                <div class="review-card reveal">
+                    <div>
+                        <div class="review-stars" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+                        <p class="review-text">"Ofisimiz için 18.000 BTU 2. el revizyonlu inverter klima aldık. Montajını da aynı gün tertemiz yaptılar. Şeffaf fiyatları ve esnaflıkları için teşekkürler."</p>
+                    </div>
+                    <div class="review-author">
+                        <strong>Burak Ö.</strong>
+                        <span>Kepez / Fabrikalar — 2. El Klima &amp; Montaj</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 6. FOOTER & LEGAL -->
-    <footer class="site-footer">
-        <div class="container footer-grid">
-            <div>
-                <div class="brand-box" style="margin-bottom:12px;">
-                    <div class="brand-symbol"><i class="fa-solid fa-snowflake"></i></div>
-                    <span class="brand-name" style="color:white;">ANTALYA'DA <span class="brand-accent">KLİMA</span></span>
-                </div>
-                <p class="footer-desc">Antalya genelinde kurumsal standartta acil klima servisi, ilaçlı yıkama bakımı, gaz dolumu ve montaj hizmetleri.</p>
+    <!-- 11. INTERACTIVE FAQ -->
+    <section class="section section-surface" id="sss">
+        <div class="container faq-layout">
+            <div class="faq-sticky reveal">
+                <span class="section-badge">Sık Sorulanlar</span>
+                <h2 style="font-size: clamp(1.65rem, 3vw, 2.25rem); margin-bottom: 12px;">Klima Servisi Hakkında Merak Edilenler</h2>
+                <p style="font-size: 0.94rem; color: var(--color-text-sub); margin-bottom: 22px;">Bakım fiyatı, aynı gün servis süresi ve garanti kapsamıyla ilgili net cevaplar.</p>
+                <a href="https://wa.me/905070871789?text=Merhaba,%20klima%20servisi%20hakkında%20bir%20sorum%20var." target="_blank" rel="noopener noreferrer" class="btn btn-pack-outline">
+                    <i class="fa-brands fa-whatsapp"></i> Teknisyene Sor
+                </a>
             </div>
-            <div>
-                <h4 class="footer-heading">İletişim & Bölge</h4>
-                <p class="footer-contact-item"><i class="fa-solid fa-phone"></i> 0507 087 17 89</p>
-                <p class="footer-contact-item"><i class="fa-solid fa-location-dot"></i> Muratpaşa / Kepez / Konyaaltı / Döşemealtı — Antalya</p>
-                <p style="color:#94A3B8;font-size:0.78rem;margin-top:10px;">Hizmet Bölgeleri: 
-                    <a href="/konyaaltinda-klima-servisi/" style="color:#0EA5E9;text-decoration:none;">Konyaaltı</a> •
-                    <a href="/muratpasada-klima-servisi/" style="color:#0EA5E9;text-decoration:none;">Muratpaşa</a> •
-                    <a href="/kepezde-klima-servisi/" style="color:#0EA5E9;text-decoration:none;">Kepez</a> •
-                    <a href="/larada-klima-servisi/" style="color:#0EA5E9;text-decoration:none;">Lara</a> •
-                    <a href="/alanyada-klima-servisi/" style="color:#0EA5E9;text-decoration:none;">Alanya</a> •
-                    <a href="/kemerde-klima-servisi/" style="color:#0EA5E9;text-decoration:none;">Kemer</a> •
-                    <a href="/serikte-klima-servisi/" style="color:#0EA5E9;text-decoration:none;">Serik</a>
-                </p>
+
+            <div class="faq-list reveal">
+                <div class="faq-item open">
+                    <button type="button" class="faq-btn" aria-expanded="true">
+                        <span>Antalya ilaçlı klima yıkama ve bakım ücreti ne kadar?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Evinizi ve duvarlarınızı kirletmeyen şeffaf koruma torbalı anti-bakteriyel ilaçlı klima yıkama ve detaylı bakım hizmetimiz 9.000–12.000 BTU klimalar için sabit 1.850 TL'dir.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-btn" aria-expanded="false">
+                        <span>Klima servisi aynı gün geliyor mu?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Evet. Muratpaşa, Konyaaltı, Kepez, Lara ve Döşemealtı bölgelerine her gün 08:00 – 23:00 arasında aynı gün, merkez ilçelerde ortalama 30 dakikada ekip yönlendiriyoruz.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-btn" aria-expanded="false">
+                        <span>Klima gaz dolumu ve bakım işlemleri garantili mi?</span>
+                        <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Evet. Orijinal R32 ve R410A vakumlu gaz dolumu, klima montajı ve tüm bakım-onarım işlemleri faturalı olarak 1 yıl resmi servis garantisi kapsamındadır.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-        <div class="footer-copy">
-            <div class="container text-center">
-                <p>© 2026 Nova Klima Servisi. NOVA GLOBAL bünyesinde. NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LİMİTED ŞİRKETİ</p>
-                <div style="margin-top: 10px; font-size: 0.76rem; color: #94A3B8; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
-                    <span>Gizlilik Politikası</span>
-                    <span>KVKK Aydınlatma Metni</span>
-                    <span>Çerez Politikası</span>
-                    <span>Hizmet Şartları</span>
+    </section>
+
+    <!-- 12. FOOTER -->
+    <footer class="site-footer" id="iletisim">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="brand-box">
+                        <div class="brand-symbol"><i class="fa-solid fa-snowflake"></i></div>
+                        <span class="brand-name" style="color:#FFFFFF;">ANTALYA'DA <span class="brand-accent">KLİMA</span></span>
+                    </div>
+                    <p class="footer-desc">Antalya genelinde 4 mevsim klima bakımı, koruma havuzlu ilaçlı yıkama, vakumlu gaz dolumu, montaj ve garantili cihaz satışı.</p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">İletişim &amp; Hizmet Bölgeleri</h4>
+                    <a href="tel:05070871789" class="footer-contact-item"><i class="fa-solid fa-phone"></i> <strong>0507 087 17 89</strong></a>
+                    <p class="footer-contact-item"><i class="fa-solid fa-location-dot"></i> Kültür Mah. 3856 Sk. No:2 D:1, Kepez / Antalya</p>
+                    <p class="footer-contact-item"><i class="fa-solid fa-clock"></i> Her Gün · 08:00 – 23:00</p>
+                    <div class="district-links">
+                        <a href="/konyaaltinda-klima-servisi/">Konyaaltı</a>
+                        <a href="/muratpasada-klima-servisi/">Muratpaşa</a>
+                        <a href="/kepezde-klima-servisi/">Kepez</a>
+                        <a href="/larada-klima-servisi/">Lara</a>
+                        <a href="/alanyada-klima-servisi/">Alanya</a>
+                        <a href="/kemerde-klima-servisi/">Kemer</a>
+                        <a href="/serikte-klima-servisi/">Serik</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-copy">
+                <div class="footer-bottom-row">
+                    <p>© 2026 Nova Klima Servisi · NOVA GLOBAL BİLİŞİM TURİZM ORGANİZASYON DANIŞMANLIK VE LİMİTED ŞİRKETİ</p>
+                    <div class="legal-links">
+                        <button type="button" class="legal-btn" data-legal="gizlilik">Gizlilik Politikası</button>
+                        <button type="button" class="legal-btn" data-legal="kvkk">KVKK Aydınlatma Metni</button>
+                        <button type="button" class="legal-btn" data-legal="cerez">Çerez Politikası</button>
+                        <button type="button" class="legal-btn" data-legal="sartlar">Hizmet Şartları</button>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <!-- GOOGLE ADS UYUMLU BAĞIMSIZ ÖZEL SERVİS YASAL BİLGİLENDİRMESİ -->
-        <div style="background: #081B2E; color: #64748B; font-size: 0.72rem; text-align: center; padding: 10px 14px; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.5;">
+        <div class="independent-disclaimer">
             <div class="container">
-                <strong>Yasal Bilgilendirme:</strong> Firmamız tescilli klima markalarının yetkili servisi olmayıp, tüketici talebi doğrultusunda garantisi bitmiş veya özel servis talep edilen cihazlara 1 yıl garantili özel teknik servis ve bakım hizmeti sunan bağımsız bir kuruluştur. Sayfada adı geçen marka isimleri ve logoları yalnızca tüketicileri bilgilendirme amaçlıdır.
+                <strong>Yasal Bilgilendirme:</strong> Firmamız tescilli klima markalarının yetkili servisi olmayıp, tüketici talebi doğrultusunda garantisi bitmiş veya özel servis talep edilen cihazlara 1 yıl garantili özel teknik servis ve bakım hizmeti sunan bağımsız bir kuruluştur. Sayfada adı geçen marka isimleri yalnızca bilgilendirme amaçlıdır.
             </div>
         </div>
     </footer>
 
-    <!-- 7. MOBILE STICKY BOTTOM ACTION BAR -->
+    <!-- LEGAL MODAL -->
+    <div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+        <div class="legal-dialog">
+            <div class="legal-dialog-head">
+                <h3 id="legalModalTitle" style="font-size:1.15rem;">Yasal Bilgilendirme</h3>
+                <button type="button" class="legal-close" id="legalClose" aria-label="Kapat"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p id="legalModalBody"></p>
+        </div>
+    </div>
+
+    <!-- MOBILE STICKY BAR -->
     <div class="mobile-sticky-bar">
         <a href="tel:05070871789" class="sticky-btn btn-call-mobile">
             <i class="fa-solid fa-phone-volume"></i>
             <span>0507 087 17 89</span>
         </a>
-        <a href="https://wa.me/905070871789?text=Merhaba,%20Antalya%20klima%20servis%20randevusu%20almak%20istiyorum." target="_blank" class="sticky-btn btn-wa-mobile">
+        <a href="https://wa.me/905070871789?text=Merhaba,%20Antalya%20klima%20servis%20randevusu%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="sticky-btn btn-wa-mobile">
             <i class="fa-brands fa-whatsapp"></i>
-            <span>WhatsApp Usta</span>
+            <span>WhatsApp Servis</span>
         </a>
     </div>
 
     <script src="app.js"></script>
-    <!-- Vercel Force Rebuild: 2026-08-09 19:08:00 - Antalya 1850 TL Yıkama, 2950 TL Gaz, 4499 TL Montaj, Sıfır/2.El Vitrin -->
 </body>
 </html>
