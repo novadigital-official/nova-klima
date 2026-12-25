@@ -1,5 +1,5 @@
 /* ══════════════════════════════════════════════════════════════
-   NOVA KLİMA SERVİSİ - INTERACTIVE LOGIC, UI & CONVERSION TRACKING
+   NOVA KLİMA SERVİSİ - INTERACTIVE LOGIC, BENTO CALCULATOR & TRACKING
    ══════════════════════════════════════════════════════════════ */
 
 window.dataLayer = window.dataLayer || [];
@@ -69,10 +69,12 @@ document.addEventListener('DOMContentLoaded', () => {
             body: 'Tüm işlemler önceden onaylanan fiyat üzerinden gerçekleştirilir ve parça-işçilik 1 yıl resmi servis garantimiz kapsamındadır. Firmamız bağımsız özel teknik servis olarak hizmet verir.'
         }
     };
+
     const legalModal = document.getElementById('legalModal');
     const legalTitle = document.getElementById('legalModalTitle');
     const legalBody = document.getElementById('legalModalBody');
     const legalClose = document.getElementById('legalClose');
+
     if (legalModal && legalTitle && legalBody) {
         document.querySelectorAll('.legal-btn').forEach((b) => {
             b.addEventListener('click', () => {
@@ -86,6 +88,11 @@ document.addEventListener('DOMContentLoaded', () => {
         legalModal.addEventListener('click', (e) => {
             if (e.target === legalModal) legalModal.classList.remove('open');
         });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && legalModal.classList.contains('open')) {
+                legalModal.classList.remove('open');
+            }
+        });
     }
 
     // 5. Scroll Reveal
@@ -98,56 +105,130 @@ document.addEventListener('DOMContentLoaded', () => {
                     io.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.12 });
+        }, { threshold: 0.1 });
         reveals.forEach((el) => io.observe(el));
     } else {
         reveals.forEach((el) => el.classList.add('is-visible'));
     }
 
-    // 6. Calculator Logic
-    const serviceType = document.getElementById('serviceType');
-    const klimaBtu = document.getElementById('klimaBtu');
+    // 6. 2026 Bento Interactive Calculator
+    const serviceBtns = document.querySelectorAll('.service-pill-btn');
+    const btuBtns = document.querySelectorAll('.btu-pill-btn');
+    const qtyMinus = document.getElementById('qtyMinus');
+    const qtyPlus = document.getElementById('qtyPlus');
+    const qtyValue = document.getElementById('qtyValue');
     const districtSelect = document.getElementById('districtSelect');
+
     const totalKlimaPrice = document.getElementById('totalKlimaPrice');
+    const ticketService = document.getElementById('ticketService');
+    const ticketSpec = document.getElementById('ticketSpec');
+    const ticketDistrict = document.getElementById('ticketDistrict');
+    const ticketNote = document.getElementById('ticketNote');
     const btnCallKlimaMaster = document.getElementById('btnCallKlimaMaster');
 
-    const updateKlimaPrice = () => {
-        if (!serviceType || !totalKlimaPrice) return;
-        const baseOption = serviceType.options[serviceType.selectedIndex];
-        let basePrice = parseInt(baseOption.getAttribute('data-price'), 10) || 1850;
-
-        let btuFee = 0;
-        const btuVal = klimaBtu?.value || '9000-12000';
-        if (btuVal === '18000') btuFee = 250;
-        else if (btuVal === '24000') btuFee = 400;
-        else if (btuVal === 'ticari') btuFee = 800;
-
-        let distFee = 0;
-        const distVal = districtSelect?.value || 'muratpasa';
-        if (distVal === 'dosemealti') distFee = 200;
-        else if (distVal === 'diğer') distFee = 400;
-
-        const totalPrice = basePrice + btuFee + distFee;
-        totalKlimaPrice.textContent = `${totalPrice.toLocaleString('tr-TR')} TL`;
+    const state = {
+        serviceKey: 'bakim',
+        serviceLabel: 'İlaçlı Yıkama & Bakım',
+        basePrice: 1850,
+        btuLabel: '9.000–12.000 BTU',
+        btuFee: 0,
+        qty: 1
     };
 
-    if (serviceType) serviceType.addEventListener('change', updateKlimaPrice);
-    if (klimaBtu) klimaBtu.addEventListener('change', updateKlimaPrice);
-    if (districtSelect) districtSelect.addEventListener('change', updateKlimaPrice);
+    const renderCalculator = () => {
+        if (!totalKlimaPrice) return;
 
-    updateKlimaPrice();
+        const distOpt = districtSelect ? districtSelect.options[districtSelect.selectedIndex] : null;
+        const distFee = distOpt ? (parseInt(distOpt.getAttribute('data-fee'), 10) || 0) : 0;
+        const distEta = distOpt ? (distOpt.getAttribute('data-eta') || '~30 Dk') : '~30 Dk';
+        const distName = distOpt ? distOpt.textContent.split('(')[0].trim() : 'Muratpaşa';
+
+        // Arıza tespiti is a flat visit check per unit/visit without BTU surcharge
+        const unitPrice = state.serviceKey === 'ariza'
+            ? state.basePrice
+            : (state.basePrice + state.btuFee);
+
+        const total = (unitPrice * state.qty) + distFee;
+
+        totalKlimaPrice.textContent = `${total.toLocaleString('tr-TR')} TL`;
+        if (qtyValue) qtyValue.textContent = `${state.qty} Adet`;
+        if (ticketService) ticketService.textContent = state.serviceLabel;
+        if (ticketSpec) ticketSpec.textContent = `${state.btuLabel} × ${state.qty}`;
+        if (ticketDistrict) ticketDistrict.textContent = `${distName} (${distEta})`;
+        if (ticketNote) {
+            ticketNote.innerHTML = state.serviceKey === 'ariza'
+                ? '<i class="fa-solid fa-circle-check"></i> Onarım Onaylanırsa Tespit Bedeli Fiyattan Düşülür'
+                : '<i class="fa-solid fa-circle-check"></i> Temiz Uygulama &amp; 1 Yıl Yazılı Garanti Dahil';
+        }
+    };
+
+    if (serviceBtns.length) {
+        serviceBtns.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                serviceBtns.forEach((b) => {
+                    b.classList.remove('active');
+                    b.setAttribute('aria-pressed', 'false');
+                });
+                btn.classList.add('active');
+                btn.setAttribute('aria-pressed', 'true');
+                state.serviceKey = btn.getAttribute('data-service') || 'bakim';
+                state.serviceLabel = btn.getAttribute('data-label') || 'İlaçlı Yıkama & Bakım';
+                state.basePrice = parseInt(btn.getAttribute('data-price'), 10) || 1850;
+                renderCalculator();
+            });
+        });
+    }
+
+    if (btuBtns.length) {
+        btuBtns.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                btuBtns.forEach((b) => {
+                    b.classList.remove('active');
+                    b.setAttribute('aria-pressed', 'false');
+                });
+                btn.classList.add('active');
+                btn.setAttribute('aria-pressed', 'true');
+                state.btuLabel = btn.getAttribute('data-btu') || '9.000–12.000 BTU';
+                state.btuFee = parseInt(btn.getAttribute('data-fee'), 10) || 0;
+                renderCalculator();
+            });
+        });
+    }
+
+    if (qtyMinus) {
+        qtyMinus.addEventListener('click', () => {
+            if (state.qty > 1) {
+                state.qty -= 1;
+                renderCalculator();
+            }
+        });
+    }
+
+    if (qtyPlus) {
+        qtyPlus.addEventListener('click', () => {
+            if (state.qty < 12) {
+                state.qty += 1;
+                renderCalculator();
+            }
+        });
+    }
+
+    if (districtSelect) {
+        districtSelect.addEventListener('change', renderCalculator);
+    }
+
+    renderCalculator();
 
     if (btnCallKlimaMaster) {
         btnCallKlimaMaster.addEventListener('click', () => {
-            const servText = serviceType.options[serviceType.selectedIndex].text;
-            const btuText = klimaBtu.options[klimaBtu.selectedIndex].text;
-            const distText = districtSelect.options[districtSelect.selectedIndex].text;
-            const finalPrice = totalKlimaPrice.textContent;
-
+            const distOpt = districtSelect ? districtSelect.options[districtSelect.selectedIndex] : null;
+            const distText = distOpt ? distOpt.textContent.trim() : 'Antalya';
+            const finalPrice = totalKlimaPrice ? totalKlimaPrice.textContent : '1.850 TL';
             const leadValue = parseInt(finalPrice.replace(/\D/g, ''), 10) || 1850;
+
             gtag('event', 'generate_lead', {
                 conversion_type: 'whatsapp_klima_calc',
-                service_type: servText,
+                service_type: state.serviceLabel,
                 value: leadValue,
                 currency: 'TRY'
             });
@@ -155,8 +236,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 fbq('track', 'Lead', { content_name: 'Klima Servis Teklifi', value: leadValue, currency: 'TRY' });
             }
 
-            const message = `Merhaba, AntalyadaKlimaServisi.com.tr üzerinden ulaştım. Antalya klima servis talebim var:\n\n• Servis Türü: ${servText}\n• Kapasite: ${btuText}\n• Konum: ${distText}\n• Tahmini Ücret: ${finalPrice}\n\nEn kısa sürede usta yönlendirmenizi rica ederim.`;
-            window.open(`https://wa.me/905070871789?text=${encodeURIComponent(message)}`, '_blank');
+            const message = `Merhaba, AntalyadaKlimaServisi.com.tr üzerinden ulaştım. Antalya klima servis talebim var:\n\n• İşlem: ${state.serviceLabel}\n• Kapasite: ${state.btuLabel}\n• Adet: ${state.qty} Klima\n• İlçe: ${distText}\n• Tahmini Net Ücret: ${finalPrice}\n\nUygun ekip için randevu rica ederim.`;
+            window.open(`https://wa.me/905070871789?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
         });
     }
 
